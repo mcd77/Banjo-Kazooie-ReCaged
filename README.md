@@ -19,7 +19,7 @@ The mod adds custom 3D heads for Banjo and Kazooie and four HD portraits across 
 You’ll need **Windows x64**, your own **Banjo-Kazooie US 1.0 ROM**, and [Banjo: Recompiled v1.0.2](https://github.com/BanjoRecomp/BanjoRecomp/releases/tag/v1.0.2). That’s the port version we tested. If you’re starting from scratch, extract `BanjoRecompiled-v1.0.2-Windows.zip` into its own folder, launch the port, select your ROM, and confirm the unmodded game starts.
 
 > [!IMPORTANT]
-> Get **`Banjo-Kazooie-ReCaged-v0.6.0-Windows.zip`** from the [release assets](https://github.com/mcd77/Banjo-Kazooie-ReCaged/releases/tag/v0.6.0). GitHub’s **Source code** archives don’t include the playable mod. The ZIP includes a native Windows DLL that runs inside the game.
+> Get **`Banjo-Kazooie-ReCaged-v0.6.0-Windows.zip`** from the [release assets](https://github.com/mcd77/Banjo-Kazooie-ReCaged/releases/tag/v0.6.0). GitHub’s **Source code** archives don’t include the playable mod. The ZIP includes an unsigned native Windows DLL that runs inside the game. To verify your download, run `Get-FileHash .\Banjo-Kazooie-ReCaged-v0.6.0-Windows.zip -Algorithm SHA256` in PowerShell from your download folder and compare the result with the ZIP entry in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Install in four steps
 
@@ -53,7 +53,7 @@ Prefer to skip the script? Close the games, back up `graphics.json`, open it in 
 
 ## Try the switch
 
-Start a game with the default options. Find a spot where you can see Banjo and the scenery together.
+Start a game with the default options. Check the heads during gameplay in Spiral Mountain. The opening concert uses a different character model, so you may see changed eyes there without the full head swap.
 
 | Action | What you should see |
 | --- | --- |
